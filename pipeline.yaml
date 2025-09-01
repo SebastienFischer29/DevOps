@@ -1,0 +1,35 @@
+stages:
+  - preparation
+  - test
+  - build
+  - deploy
+
+jobs:
+  preparation_job:
+    stage: preparation
+    script:
+      - echo "Suprpession des projet "
+      - rm -rf DemoApp # suppression des dossier 
+      - rm -rf DemoApp.Test
+      - echo "Creation console et projet de test "
+      - dotnet new console -o DemoApp
+      - dotnet new xunit -o DemoApp.Test
+
+  test_job:
+    stage: test
+    script:
+      - echo "Exécution des tests..."
+      - dotnet test DemoApp.Test/DemoApp.Test.csproj 
+
+  build_job:
+    stage: build
+    script:
+      - echo "Construction du projet..."
+      - dotnet build DemoApp/DemoApp.csproj
+
+  deploy_job:
+    stage: deploy
+    script:
+      - echo "Déploiement de l'application..."
+      - cd DemoApp/ && dotnet run
+ 

@@ -1,0 +1,15 @@
+/workspaces/DevOps/DemoApp/bin/Debug/net8.0/DemoApp
+/workspaces/DevOps/DemoApp/bin/Debug/net8.0/DemoApp.deps.json
+/workspaces/DevOps/DemoApp/bin/Debug/net8.0/DemoApp.runtimeconfig.json
+/workspaces/DevOps/DemoApp/bin/Debug/net8.0/DemoApp.dll
+/workspaces/DevOps/DemoApp/bin/Debug/net8.0/DemoApp.pdb
+/workspaces/DevOps/DemoApp/obj/Debug/net8.0/DemoApp.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/DevOps/DemoApp/obj/Debug/net8.0/DemoApp.AssemblyInfoInputs.cache
+/workspaces/DevOps/DemoApp/obj/Debug/net8.0/DemoApp.AssemblyInfo.cs
+/workspaces/DevOps/DemoApp/obj/Debug/net8.0/DemoApp.csproj.CoreCompileInputs.cache
+/workspaces/DevOps/DemoApp/obj/Debug/net8.0/DemoApp.sourcelink.json
+/workspaces/DevOps/DemoApp/obj/Debug/net8.0/DemoApp.dll
+/workspaces/DevOps/DemoApp/obj/Debug/net8.0/refint/DemoApp.dll
+/workspaces/DevOps/DemoApp/obj/Debug/net8.0/DemoApp.pdb
+/workspaces/DevOps/DemoApp/obj/Debug/net8.0/DemoApp.genruntimeconfig.cache
+/workspaces/DevOps/DemoApp/obj/Debug/net8.0/ref/DemoApp.dll
